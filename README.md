@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz L 3500](previewimage.png)
 
+## History
+
+At the Hanover exhibition in May 1949, Mercedes-Benz presented the L 3250, a new delivery lorry built around the 4.6-litre OM 312 six-cylinder diesel. Its original payload of 3¼ tonnes gave the vehicle its name. An increase to 3½ tonnes in 1950 brought the more familiar **L 3500** designation.
+
+Built in Mannheim, the truck had a conventional bonnet, separate wings and a compact cab that left much of the chassis available to the bodybuilder. The 3.6 and 4.2 metre wheelbases gave operators a choice between manoeuvrability and platform length. The same basic design could carry produce to market, haul building materials or take a crew and water tank to a fire.
+
+The all-wheel-drive LA models extended its usefulness beyond paved roads. In 1954 Mercedes-Benz adopted the internal series number for the badge, and the familiar three-and-a-half-tonner continued as the L 311.
+
 ## Installation
 
 1. [Download 900003500.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-L3500/raw/refs/heads/main/production/900003500.zip).
