@@ -1,0 +1,566 @@
+{
+  "pack": "L3500",
+  "id": "900003500",
+  "repo": "Mercedes-Benz-L3500",
+  "vehicles": {
+    "l3500_36": {
+      "name": "Mercedes-Benz L 3500/36 - Flatbed",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz L 3500/36 - Flatbed\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 80",
+        "$MOVEMENT_POWER_KW 66.2",
+        "$MOVEMENT_EMPTY_WEIGHT 3.200",
+        "$AVAILABLE 1950 1954",
+        "$COUNTRY 39005",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 145",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$RESOURCE_CAPACITY 3.5",
+        "$RESOURCE_VISUALIZATION",
+        "rotation",
+        "0 0 0",
+        "min",
+        "0.0000 1.1714 -1.3750",
+        "0.9174 0.4800 0.8208",
+        "max",
+        "0.0000 1.1814 -1.3750",
+        "0.9174 0.5900 0.8208",
+        "$CARGOVEHICLE_VISUALIZATION",
+        "min -1.0200 1.1684 0.3370",
+        "max 1.0200 1.1684 -3.0870"
+      ],
+      "count": 4,
+      "speed": 80.0,
+      "siren": false,
+      "paint": [
+        4,
+        0,
+        1,
+        2
+      ]
+    },
+    "l3500_42": {
+      "name": "Mercedes-Benz L 3500/42 - Flatbed",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz L 3500/42 - Flatbed\"",
+        "$COST_USD 1",
+        "$FAMILY 900003500/l3500_36",
+        "$MOVEMENT_SPEED 80",
+        "$MOVEMENT_POWER_KW 66.2",
+        "$MOVEMENT_EMPTY_WEIGHT 3.450",
+        "$AVAILABLE 1950 1954",
+        "$COUNTRY 39005",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 145",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$RESOURCE_CAPACITY 3.5",
+        "$RESOURCE_VISUALIZATION",
+        "rotation",
+        "0 0 0",
+        "min",
+        "0.0000 1.1714 -1.3750",
+        "0.9174 0.4800 0.9792",
+        "max",
+        "0.0000 1.1814 -1.3750",
+        "0.9174 0.5900 0.9792",
+        "$CARGOVEHICLE_VISUALIZATION",
+        "min -1.0200 1.1684 0.6370",
+        "max 1.0200 1.1684 -3.3870"
+      ],
+      "count": 4,
+      "speed": 80.0,
+      "siren": false,
+      "paint": [
+        4,
+        0,
+        1,
+        2
+      ]
+    },
+    "l3500_tilt": {
+      "name": "Mercedes-Benz L 3500/42 - Canvas Truck",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz L 3500/42 - Canvas Truck\"",
+        "$COST_USD 1",
+        "$FAMILY 900003500/l3500_36",
+        "$MOVEMENT_SPEED 80",
+        "$MOVEMENT_POWER_KW 66.2",
+        "$MOVEMENT_EMPTY_WEIGHT 3.600",
+        "$AVAILABLE 1950 1954",
+        "$COUNTRY 39005",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 145",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_COVERED",
+        "$RESOURCE_CAPACITY 3.35"
+      ],
+      "count": 4,
+      "speed": 80.0,
+      "siren": false,
+      "paint": [
+        4,
+        0,
+        1,
+        2
+      ]
+    },
+    "l3500_box": {
+      "name": "Mercedes-Benz L 3500/42 - Parcel Van",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz L 3500/42 - Parcel Van\"",
+        "$COST_USD 1",
+        "$FAMILY 900003500/l3500_36",
+        "$MOVEMENT_SPEED 80",
+        "$MOVEMENT_POWER_KW 66.2",
+        "$MOVEMENT_EMPTY_WEIGHT 3.900",
+        "$AVAILABLE 1950 1954",
+        "$COUNTRY 39005",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 145",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_COVERED",
+        "$RESOURCE_CAPACITY 3.1"
+      ],
+      "count": 4,
+      "speed": 80.0,
+      "siren": false,
+      "paint": [
+        3,
+        0,
+        1,
+        2
+      ]
+    },
+    "l3500_k32": {
+      "name": "Mercedes-Benz L 3500 K/32 - Tipper",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz L 3500 K/32 - Tipper\"",
+        "$COST_USD 1",
+        "$FAMILY 900003500/l3500_36",
+        "$MOVEMENT_SPEED 75",
+        "$MOVEMENT_POWER_KW 66.2",
+        "$MOVEMENT_EMPTY_WEIGHT 3.550",
+        "$AVAILABLE 1950 1954",
+        "$COUNTRY 39005",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 145",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_GRAVEL",
+        "$RESOURCE_CAPACITY 3.15",
+        "$DUMPER_DECK_PIVOT",
+        "deck",
+        "0.0000 1.0604 -2.6545",
+        "$RESOURCE_VISUALIZATION",
+        "rotation",
+        "0 0 0",
+        "min",
+        "0.0000 1.1714 -1.3750",
+        "0.5596 1.0000 0.4936",
+        "max",
+        "0.0000 1.7960 -1.3750",
+        "0.9174 0.8600 0.6670"
+      ],
+      "count": 4,
+      "speed": 75.0,
+      "siren": false,
+      "paint": [
+        6,
+        0,
+        1,
+        2
+      ]
+    },
+    "l3500_k36": {
+      "name": "Mercedes-Benz L 3500 K/36 - Tipper",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz L 3500 K/36 - Tipper\"",
+        "$COST_USD 1",
+        "$FAMILY 900003500/l3500_36",
+        "$MOVEMENT_SPEED 75",
+        "$MOVEMENT_POWER_KW 66.2",
+        "$MOVEMENT_EMPTY_WEIGHT 3.720",
+        "$AVAILABLE 1950 1954",
+        "$COUNTRY 39005",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 145",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_GRAVEL",
+        "$RESOURCE_CAPACITY 3.28",
+        "$DUMPER_DECK_PIVOT",
+        "deck",
+        "0.0000 1.0604 -2.8545",
+        "$RESOURCE_VISUALIZATION",
+        "rotation",
+        "0 0 0",
+        "min",
+        "0.0000 1.1714 -1.3750",
+        "0.5596 1.0000 0.5739",
+        "max",
+        "0.0000 1.7960 -1.3750",
+        "0.9174 0.8600 0.7756"
+      ],
+      "count": 4,
+      "speed": 75.0,
+      "siren": false,
+      "paint": [
+        6,
+        0,
+        1,
+        2
+      ]
+    },
+    "l3500_sa": {
+      "name": "Mercedes-Benz L 3500 Sa - Platform Semi",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz L 3500 Sa - Platform Semi\"",
+        "$COST_USD 1",
+        "$FAMILY 900003500/l3500_36",
+        "$MOVEMENT_SPEED 75",
+        "$MOVEMENT_POWER_KW 66.2",
+        "$MOVEMENT_EMPTY_WEIGHT 5.300",
+        "$AVAILABLE 1950 1954",
+        "$COUNTRY 39005",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 145",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$RESOURCE_CAPACITY 7.2",
+        "$JOINT joint.nmf 1.73 0.78",
+        "$LODJOINT1 lod_joint.nmf",
+        "$RESOURCE_VISUALIZATION_JOINT",
+        "rotation",
+        "0 0 0",
+        "min",
+        "0.0000 1.3624 0.0220",
+        "0.9174 0.4800 1.3751",
+        "max",
+        "0.0000 1.3770 0.0220",
+        "0.9174 0.5900 1.3751"
+      ],
+      "count": 4,
+      "speed": 75.0,
+      "siren": false,
+      "paint": [
+        4,
+        0,
+        1,
+        2
+      ]
+    },
+    "l3500_m": {
+      "name": "Mercedes-Benz L 3500 M - KUKA 6 m3",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz L 3500 M - KUKA 6 m3\"",
+        "$COST_USD 1",
+        "$FAMILY 900003500/l3500_36",
+        "$MOVEMENT_SPEED 75",
+        "$MOVEMENT_POWER_KW 66.2",
+        "$MOVEMENT_EMPTY_WEIGHT 4.950",
+        "$AVAILABLE 1950 1954",
+        "$COUNTRY 39005",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 145",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_WASTE",
+        "$RESOURCE_CAPACITY 2.05",
+        "$SKILL_WASTE_CONTAINER_SMALL 1"
+      ],
+      "count": 3,
+      "speed": 75.0,
+      "siren": false,
+      "paint": [
+        4,
+        0,
+        1
+      ]
+    },
+    "la3500_42": {
+      "name": "Mercedes-Benz LA 3500/42 - 4x4 Flatbed",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz LA 3500/42 - 4x4 Flatbed\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 73",
+        "$MOVEMENT_POWER_KW 66.2",
+        "$MOVEMENT_EMPTY_WEIGHT 3.800",
+        "$AVAILABLE 1951 1954",
+        "$COUNTRY 39005",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 145",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$RESOURCE_CAPACITY 3.3",
+        "$RESOURCE_VISUALIZATION",
+        "rotation",
+        "0 0 0",
+        "min",
+        "0.0000 1.2191 -1.3750",
+        "0.9174 0.4800 0.9792",
+        "max",
+        "0.0000 1.2460 -1.3750",
+        "0.9174 0.5900 0.9792",
+        "$CARGOVEHICLE_VISUALIZATION",
+        "min -1.0200 1.2161 0.6370",
+        "max 1.0200 1.2161 -3.3870"
+      ],
+      "count": 4,
+      "speed": 73.0,
+      "siren": false,
+      "paint": [
+        4,
+        0,
+        1,
+        2
+      ]
+    },
+    "la3500_k": {
+      "name": "Mercedes-Benz LA 3500 K - 4x4 Tipper",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz LA 3500 K - 4x4 Tipper\"",
+        "$COST_USD 1",
+        "$FAMILY 900003500/la3500_42",
+        "$MOVEMENT_SPEED 73",
+        "$MOVEMENT_POWER_KW 66.2",
+        "$MOVEMENT_EMPTY_WEIGHT 4.100",
+        "$AVAILABLE 1951 1954",
+        "$COUNTRY 39005",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 145",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_GRAVEL",
+        "$RESOURCE_CAPACITY 3",
+        "$DUMPER_DECK_PIVOT",
+        "deck",
+        "0.0000 1.1081 -2.8545",
+        "$RESOURCE_VISUALIZATION",
+        "rotation",
+        "0 0 0",
+        "min",
+        "0.0000 1.2191 -1.3750",
+        "0.5596 1.0000 0.5655",
+        "max",
+        "0.0000 1.8880 -1.3750",
+        "0.9174 0.8600 0.7642"
+      ],
+      "count": 4,
+      "speed": 73.0,
+      "siren": false,
+      "paint": [
+        6,
+        0,
+        1,
+        2
+      ]
+    },
+    "la3500_sa": {
+      "name": "Mercedes-Benz LA 3500 Sa - 4x4 Platform Semi",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz LA 3500 Sa - 4x4 Platform Semi\"",
+        "$COST_USD 1",
+        "$FAMILY 900003500/la3500_42",
+        "$MOVEMENT_SPEED 73",
+        "$MOVEMENT_POWER_KW 66.2",
+        "$MOVEMENT_EMPTY_WEIGHT 5.500",
+        "$AVAILABLE 1951 1954",
+        "$COUNTRY 39005",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 145",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OPEN",
+        "$RESOURCE_CAPACITY 7",
+        "$JOINT joint.nmf 1.73 0.78",
+        "$LODJOINT1 lod_joint.nmf",
+        "$RESOURCE_VISUALIZATION_JOINT",
+        "rotation",
+        "0 0 0",
+        "min",
+        "0.0000 1.4102 0.0220",
+        "0.9174 0.4800 1.3751",
+        "max",
+        "0.0000 1.4690 0.0220",
+        "0.9174 0.5900 1.3751"
+      ],
+      "count": 4,
+      "speed": 73.0,
+      "siren": false,
+      "paint": [
+        4,
+        0,
+        1,
+        2
+      ]
+    },
+    "lf3500_dl25": {
+      "name": "Mercedes-Benz LF 3500 - Metz DL 25",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz LF 3500 - Metz DL 25\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 80",
+        "$MOVEMENT_POWER_KW 66.2",
+        "$MOVEMENT_EMPTY_WEIGHT 6.500",
+        "$AVAILABLE 1951 1954",
+        "$COUNTRY 39005",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 145",
+        "$SKILL_FIRETRUCK 15"
+      ],
+      "count": 1,
+      "speed": 80.0,
+      "siren": true,
+      "paint": [
+        0
+      ]
+    },
+    "l3500_cold": {
+      "name": "Mercedes-Benz L 3500/42 - Insulated Van",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz L 3500/42 - Insulated Van\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 80",
+        "$MOVEMENT_POWER_KW 66.2",
+        "$MOVEMENT_EMPTY_WEIGHT 4.150",
+        "$AVAILABLE 1952 1954",
+        "$COUNTRY 39005",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 145",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_COOLER",
+        "$RESOURCE_CAPACITY 2.85"
+      ],
+      "count": 3,
+      "speed": 80.0,
+      "siren": false,
+      "paint": [
+        9,
+        0,
+        1
+      ]
+    },
+    "l3500_polizei": {
+      "name": "Mercedes-Benz L 3500 - Polizei Hessen Radio Bus",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz L 3500 - Polizei Hessen Radio Bus\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 80",
+        "$MOVEMENT_POWER_KW 66.2",
+        "$MOVEMENT_EMPTY_WEIGHT 5.800",
+        "$AVAILABLE 1952 1952",
+        "$COUNTRY 39005",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 145",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 4",
+        "$SKILL_POLICECAR 1"
+      ],
+      "count": 1,
+      "speed": 80.0,
+      "siren": true,
+      "paint": [
+        4
+      ]
+    },
+    "lf3500_lf15": {
+      "name": "Mercedes-Benz LF 3500/42 - LF 15",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz LF 3500/42 - LF 15\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 80",
+        "$MOVEMENT_POWER_KW 66.2",
+        "$MOVEMENT_EMPTY_WEIGHT 5.900",
+        "$AVAILABLE 1952 1954",
+        "$COUNTRY 39005",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 145",
+        "$SKILL_FIRETRUCK 16"
+      ],
+      "count": 1,
+      "speed": 80.0,
+      "siren": true,
+      "paint": [
+        0
+      ]
+    },
+    "lf3500_tlf15": {
+      "name": "Mercedes-Benz LF 3500/36 - TLF 15",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz LF 3500/36 - TLF 15\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 80",
+        "$MOVEMENT_POWER_KW 66.2",
+        "$MOVEMENT_EMPTY_WEIGHT 5.100",
+        "$AVAILABLE 1952 1954",
+        "$COUNTRY 39005",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 145",
+        "$SKILL_FIRETRUCK 15"
+      ],
+      "count": 1,
+      "speed": 80.0,
+      "siren": true,
+      "paint": [
+        0
+      ]
+    },
+    "l3500_tank": {
+      "name": "Mercedes-Benz L 3500 - Fuel Tanker",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz L 3500 - Fuel Tanker\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 80",
+        "$MOVEMENT_POWER_KW 66.2",
+        "$MOVEMENT_EMPTY_WEIGHT 4.000",
+        "$AVAILABLE 1953 1954",
+        "$COUNTRY 39005",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 145",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_OIL",
+        "$RESOURCE_CAPACITY 3"
+      ],
+      "count": 3,
+      "speed": 80.0,
+      "siren": false,
+      "paint": [
+        6,
+        0,
+        1
+      ]
+    },
+    "laf3500_tlf15": {
+      "name": "Mercedes-Benz LAF 3500/42 - 4x4 TLF 15",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz LAF 3500/42 - 4x4 TLF 15\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 75",
+        "$MOVEMENT_POWER_KW 66.2",
+        "$MOVEMENT_EMPTY_WEIGHT 5.450",
+        "$AVAILABLE 1953 1954",
+        "$COUNTRY 39005",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 145",
+        "$SKILL_FIRETRUCK 15"
+      ],
+      "count": 1,
+      "speed": 75.0,
+      "siren": true,
+      "paint": [
+        0
+      ]
+    }
+  },
+  "tags": [
+    "3",
+    "4"
+  ],
+  "title": "Mercedes-Benz L 3500",
+  "note": "Bonneted freight and municipal vehicles. The separate load bodies include platforms, closed cargo bodies, articulated combinations and tipping decks. Fire appliances carry roof equipment and separate blue beacons.",
+  "gears": 5,
+  "rpm": 22
+}
