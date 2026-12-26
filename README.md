@@ -14,8 +14,8 @@ The all-wheel-drive LA models extended its usefulness beyond paved roads. In 195
 
 ## Installation
 
-1. [Download 900003500.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-L3500/raw/refs/heads/main/production/900003500.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900003500.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-L3500/raw/refs/heads/main/production/900003500.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900003500/workshopconfig.ini`.
 
 ## Vehicles
